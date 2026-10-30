@@ -1,0 +1,187 @@
+%-------------------------------------------------------------
+% Jishnu Prasad -- Resume (Robotics / Embedded / Edge / Software)
+% Compiles with pdfLaTeX (Overleaf default). Two pages are fine.
+%-------------------------------------------------------------
+\documentclass[10pt,letterpaper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{charter}
+\usepackage[margin=0.7in, top=0.55in, bottom=0.55in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage[usenames,dvipsnames]{xcolor}
+\usepackage{microtype}
+\usepackage{needspace}
+\usepackage{tabularx}
+\usepackage[colorlinks=true, urlcolor=accent, linkcolor=accent]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+
+\definecolor{accent}{RGB}{20,60,130}
+\definecolor{muted}{RGB}{80,80,80}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedbottom
+\urlstyle{same}
+
+% ---------- section style ----------
+\titleformat{\section}{\large\scshape\bfseries\color{accent}}{}{0em}{}[\vspace{-5pt}\textcolor{accent}{\titlerule}]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+
+% ---------- bullet style ----------
+\setlist[itemize]{leftmargin=1.1em, labelsep=0.5em, itemsep=2pt, topsep=3pt, parsep=0pt, partopsep=0pt, label=\textbullet}
+
+% ---------- helpers ----------
+\newcommand{\link}[2]{\href{#1}{\underline{#2}}}
+
+% \entry{Org}{Location}{Role | tech}{Dates}
+\newcommand{\entry}[4]{%
+  \Needspace{5\baselineskip}%
+  \vspace{5pt}%
+  {\bfseries #1}\hfill{\small #2}\par
+  {\small\itshape #3}\hfill{\small\itshape #4}\par
+  \vspace{1pt}%
+}
+
+% \project{Name}{Tech}{Right-hand tag or link}
+\newcommand{\project}[3]{%
+  \Needspace{5\baselineskip}%
+  \vspace{5pt}%
+  {\bfseries #1}\hfill{\small #3}\par
+  {\small\itshape\color{muted} #2}\par
+  \vspace{1pt}%
+}
+
+\begin{document}
+
+% ---------- HEADER ----------
+\begin{center}
+  {\Huge\scshape\bfseries Jishnu Prasad}\\[5pt]
+  {\small
+  +91\,98447\,78936 \;\textbar\;
+  \link{mailto:thisisjishnuprasad888@gmail.com}{thisisjishnuprasad888@gmail.com} \;\textbar\;
+  \link{https://linkedin.com/in/jishnu-prasad-ba90a9328}{linkedin.com/in/jishnu-prasad-ba90a9328}\\[2pt]
+  \link{https://github.com/Jishnu-Prasad888}{github.com/Jishnu-Prasad888} \;\textbar\;
+  \link{https://jishnu-prasad.vercel.app}{jishnu-prasad.vercel.app}}
+\end{center}
+
+% ---------- SUMMARY ----------
+\vspace{2pt}
+\begin{center}\small\itshape\color{muted}
+Electrical engineering student who builds across control systems, embedded hardware, edge infrastructure and ML. I like the places where they meet, because that is where robots usually break and where good software helps most.
+\end{center}
+
+% ---------- EDUCATION ----------
+\section{Education}
+\vspace{2pt}
+{\bfseries National Institute of Technology Karnataka (NITK), Surathkal}\hfill{\small Sep.~2024 -- Present}\par
+{\small\itshape B.Tech, Electrical and Electronics Engineering}\hfill{\small CGPA: \textbf{7.18 / 10}}\par
+
+% ---------- EXPERIENCE ----------
+\section{Experience}
+
+\entry{HALE (Healthcare Analytics and Language Engineering) Lab, NITK}{IT Dept., Surathkal}
+  {Research Intern \;\textbar\; Edge Computing, ROS2, Kubernetes, Ansible, Raspberry Pi}{Jan.~2025 -- Present}
+\begin{itemize}
+  \item Engineered and operate a multi-node \textbf{Raspberry Pi 5 k3s cluster} with \textbf{MetalLB and NGINX Ingress} for load-balanced, TLS-secured edge inference on constrained ARM hardware, with reproducible provisioning via \textbf{Ansible}.
+  \item Built a full observability stack (\textbf{Prometheus, Grafana, Loki, Promtail}) and deployed \textbf{MinIO} (S3-compatible) object storage, Flask/React apps and \textbf{JupyterHub}, solving multi-node storage, image distribution and service-discovery problems.
+  \item Designed a multimodal pipeline fusing \textbf{satellite/drone imagery} with SLM-based \textbf{RAG} over disaster reports, with a real-time natural-language query interface for disaster-intelligence decision support.
+\end{itemize}
+
+\entry{SPIRE (Signal Processing, Interpretation and REpresentation) Lab}{IISc, Bengaluru}
+  {Research Intern \;\textbar\; Multimodal Retrieval Systems \& LLM Evaluation}{May 2026 -- July 2026}
+\begin{itemize}
+  \item Built a \textbf{multilingual (English \& Kannada) multimodal RAG system} for SBI banking forms and documentation, combining \textbf{OCR and web scraping} with a \textbf{multi-agent retrieval framework} that routes queries across PDF, Markdown, Excel and HTML sources. Grew the knowledge base to \textbf{1,400+ documents}.
+  \item Implemented a \textbf{Knowledge-Augmented Generation (KAG)} architecture with a \textbf{1,900+ node knowledge graph} to overcome the limits of traditional RAG on complex queries, improving context recall and faithfulness. Reached \textbf{83\%+ meaning-match accuracy} on an 800+ question-answer evaluation set.
+  \item \textbf{Fine-tuned a Qwen3-27B-Instruct model} as an answer-quality critic scoring \textbf{Accuracy, Answer Relevancy and Faithfulness}, driving a \textbf{DeepThink feedback loop}.
+\end{itemize}
+
+\entry{Urban Records}{Remote}
+  {Freelance Full-Stack Engineer \;\textbar\; Django, React, Docker, PostgreSQL, Dokploy}{Sep.~2025 -- Nov.~2025}
+\begin{itemize}
+  \item Built and deployed a containerized document management platform with \textbf{Django REST Framework and React}, serving \textbf{500+ users} and cutting document processing time from days to hours.
+\end{itemize}
+
+% ---------- PROJECTS ----------
+\section{Projects}
+
+\project{ATLAS --- Fleet Management \& Telemetry Platform}
+  {NATS JetStream, Django, React, Redis, Docker, Nginx, Cloudflare Tunnel}
+  {\link{https://github.com/Jishnu-Prasad888/ATLAS}{GitHub}}
+\begin{itemize}
+  \item Built a distributed Linux fleet management and observability platform: a central \textbf{ATLAS} control plane plus lightweight \textbf{Beacon} agents that manage machines without direct SSH.
+  \item Engineered secure \textbf{NATS JetStream} messaging with durable delivery, \textbf{offline buffering, message replay}, dead-letter queues and \textbf{mTLS} for resilient remote operations.
+  \item Live telemetry for \textbf{CPU, RAM, disk, network, processes, Docker and Kubernetes}, centralized logs, multi-tenant \textbf{RBAC}, immutable audit logs and \textbf{multi-agent AI-assisted} anomaly and root-cause analysis.
+\end{itemize}
+
+\project{Caterpillar Autonomy Challenge --- Sand Berm Construction Rover}
+  {ROS2, Python, LiDAR, SLAM, YOLOv8, Raspberry Pi 5, Hailo AI HAT}
+  {\textbf{Top 10 of 1,922 teams}, IIT Madras}
+\begin{itemize}
+  \item Developed a \textbf{LiDAR obstacle-detection pipeline} on \texttt{/scan} data to find boulders and generate real-time avoidance footprints, integrated with \textbf{SLAM occupancy-grid} mapping.
+  \item Built the sensor-fusion and path-planning stack (LiDAR, odometry, occupancy grids) for unstructured terrain on resource-constrained hardware, and fine-tuned \textbf{YOLOv8n} for crater detection (\textasciitilde92\% mAP).
+\end{itemize}
+
+\project{RescueMind --- AI-Powered Disaster Intelligence System}
+  {Deep Learning, Satellite Imagery, RAG, Computer Vision, Team Project at IET NITK}
+  {}
+\begin{itemize}
+  \item Detects floods, wildfires, earthquakes and cyclones with deep learning on satellite imagery; adds heatmaps, a RAG-based disaster assistant, live feeds, smart routing and maritime vessel tracking, plus an experimental AI rover (computer vision, GPS, ultrasonic sensors, safety overrides).
+\end{itemize}
+
+\project{LLM-Guided Autonomous Rover}
+  {ROS2, Raspberry Pi 5, ESP32, React Native, Gemini, YOLO}
+  {}
+\begin{itemize}
+  \item ROS2 + Raspberry Pi 5 rover where camera frames go to Gemini for real-time navigation commands; \textbf{motor control offloaded to an ESP32} over WiFi, with a React Native control app and a local \textbf{YOLO} obstacle-avoidance fallback.
+\end{itemize}
+
+\project{PacketLens --- Network Flow Monitoring Tool}
+  {Packet Capture, Force-Directed Graphs, HTTP API, MCP, IET NITK Project Expo 2026}
+  {}
+\begin{itemize}
+  \item Visualizes network traffic as interactive force-directed graphs, with real-time packet capture, process-level attribution, an HTTP API and \textbf{MCP integration} for natural-language network queries.
+\end{itemize}
+
+\project{Memora --- Redis-Compatible In-Memory Database}
+  {Go, TCP, Concurrent Systems}
+  {\link{https://github.com/Jishnu-Prasad888/Memora}{GitHub}}
+\begin{itemize}
+  \item Built in Go with \textbf{RESP protocol} support, concurrent TCP handling, custom hash-table storage, \textbf{TTL expiration} and snapshot persistence; sustained \textbf{226K+ ops/sec} over 1M operations at \textbf{39\,$\mu$s P50} and 2.0\,ms P99.
+\end{itemize}
+
+\project{Multi-Camera Live Sky Stitching System}
+  {OpenCV, PyTorch, Raspberry Pi, ESP32, MPU6050}
+  {}
+\begin{itemize}
+  \item Built a four-camera panoramic system with a synchronized webcam, \textbf{MPU6050 IMU} and ESP32 pipeline for calibration and orientation-aware, \textbf{homography-based} real-time stitching in OpenCV.
+\end{itemize}
+
+\vspace{6pt}
+{\small\textbf{Also built:} \textbf{SysSight} (React/Django monitoring dashboard with agents, JWT auth, RBAC); \textbf{StellarInk} (Flask/React constellation generator, deployed on my Raspberry Pi k3s homelab); \textbf{Shipyard} (Tauri/Rust Markdown editor with PDF export).}
+
+% ---------- SKILLS ----------
+\section{Technical Skills}
+\vspace{1pt}
+\small
+\begin{tabularx}{\textwidth}{@{}p{1.45in}X@{}}
+  \textbf{Languages} & Python, C++, Go, JavaScript/TypeScript, MATLAB \\[3pt]
+  \textbf{Robotics \& Embedded} & ROS2, SLAM, LiDAR, Sensor Fusion, ESP32, Raspberry Pi, Hailo AI HAT, IMU (MPU6050), Arduino, Simulink, Control Systems \\[3pt]
+  \textbf{Systems \& Infrastructure} & Linux, Docker, Kubernetes (k3s), Ansible, NATS JetStream, Redis, PostgreSQL, Kafka, Prometheus, Grafana, Loki, AWS (basics) \\[3pt]
+  \textbf{ML / AI} & PyTorch, TensorFlow, OpenCV, YOLOv8, LangChain, RAG, LLM Fine-Tuning, Multimodal AI, MCP \\[3pt]
+  \textbf{Web} & Django, FastAPI, React, Next.js, Flask \\
+\end{tabularx}
+\normalsize
+
+% ---------- LEADERSHIP ----------
+\section{Leadership \& Achievements}
+\begin{itemize}
+  \item \textbf{Chief Technical Coordinator}, Amateur Astronomy Club (AAC) \& SMILE Club, NITK: co-led Arduino-based astronomy projects, ran technical events and founded sub-teams to improve execution.
+  \item \textbf{Team Lead}, Schneider Electric Go Green 2025 (Team EcoLogic): led a team designing a decentralized solar-powered hydrogen and biogas system for rural energy and waste management.
+  \item \textbf{Open source and hackathons:} GSSoC'25 and '26 (Homelab-Monitor, Tabularis); Smart India Hackathon NITK internal round, first for our problem statement.
+\end{itemize}
+
+\end{document}
