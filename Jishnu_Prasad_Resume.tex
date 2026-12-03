@@ -1,0 +1,244 @@
+%-------------------------
+% Resume in LaTeX — based on Jake's Resume template
+% Author : Jake Gutierrez (original template)
+% License : MIT
+%------------------------
+
+\documentclass[letterpaper,10pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[colorlinks=true,urlcolor=blue,linkcolor=blue]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{textcomp}
+\usepackage{microtype}
+\input{glyphtounicode}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\topmargin}{-21pt}
+\addtolength{\textheight}{1.0in}
+\linespread{1.08}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-1pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generated pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.98\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}%
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.2in]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{4pt}}
+
+\newcommand{\resumeItemTight}[1]{
+  \item\small{#1\par}
+}
+
+%-------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING----------
+\begin{center}
+    \textbf{\Huge Jishnu Prasad} \\ \vspace{-1pt}
+    \small +91\,98447\,78936 \quad$|$\quad
+    \href{mailto:thisisjishnuprasad888@gmail.com}{\underline{thisisjishnuprasad888@gmail.com}} \quad$|$\quad
+    \href{https://linkedin.com/in/jishnu-prasad-ba90a9328}{\underline{linkedin.com/in/jishnu-prasad-ba90a9328}} \\ \vspace{2pt}
+    \href{https://github.com/Jishnu-Prasad888}{\underline{github.com/Jishnu-Prasad888}} \quad$|$\quad
+    \href{https://jishnu-prasad.vercel.app}{\underline{jishnu-prasad.vercel.app}}
+\end{center}
+\vspace{-28pt}
+
+
+%-----------EDUCATION-----------
+\section{Education}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {National Institute of Technology Karnataka (NITK Surathkal)}{\small Surathkal, India}
+      {B.Tech in Electrical and Electronics Engineering \quad CGPA: \textbf{7.36 / 10}}{Sep. 2024 -- Present}
+  \resumeSubHeadingListEnd
+
+
+%-----------EXPERIENCE-----------
+\section{Experience}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {SPIRE (Signal Processing, Interpretation and REpresentation) Lab}{\small\textbf{Indian Institute of Science ( IISC )}}
+      {\textbf{Research Intern} {\upshape $|$ Multimodal Retrieval Systems \& LLM Evaluation}}{May 2026 -- July 2026}
+      \resumeItemListStart
+        \resumeItem{Built a \textbf{multilingual (English \& Kannada) multimodal RAG system} for SBI banking forms and documentation, integrating \textbf{OCR and web scraping}, alongside a \textbf{multi-agent retrieval framework} that dynamically routed queries across PDF, Markdown, Excel, and HTML sources for accurate, context-aware question answering.}
+        \resumeItem{Implemented a \textbf{Knowledge-Augmented Generation (KAG)} architecture to overcome limitations of traditional RAG on complex banking queries, enhancing context recall and faithfulness.}
+        \resumeItem{\textbf{Fine-tuned a Qwen3-27B-Instruct model} on a custom evaluation dataset to act as an answer-quality critic, scoring responses on \textbf{Accuracy, Answer Relevancy, and Faithfulness} to enable a \textbf{DeepThink feedback loop}.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {HALE (Healthcare Analytics and Language Engineering) Lab}{\small\textbf{IT Dept. NITK}}
+      {\textbf{Research Intern} {\upshape $|$ Kubernetes, Redis, RAG, Ansible, Raspberry PI}}{Jan 2026 -- Present}
+      \resumeItemListStart
+        \resumeItem{Engineered and operated a multi-node \textbf{Raspberry Pi k3s cluster} with \textbf{MetalLB and NGINX Ingress}, enabling load-balanced, TLS-secured service delivery.}
+        \resumeItem{Built a full observability stack using \textbf{Prometheus, Grafana, Loki, and Promtail} for centralized monitoring and log aggregation.}
+        \resumeItem{Deployed distributed AWS S3 compatible object storage with \textbf{MinIO}, Flask/React applications, and \textbf{JupyterHub}, addressing multi-node storage, image distribution, and service discovery challenges.}
+        \resumeItem{\textbf{Ansible}-based provisioning and orchestration for reproducible edge inference workloads on a Raspberry Pi 5 Kubernetes cluster.}
+        \resumeItem{Led the experimental testbed, fault injection (\textbf{Chaos Mesh}) and evaluation pipeline for the first-author RCA research paper listed under Research (312 labelled episodes).}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {Urban Records}{\small\textbf{Remote}}
+      {\textbf{Freelance Full-Stack Engineer} {\upshape $|$ Django, ReactJs, Docker, PostgreSQL, Dokploy}}{Sep. 2025 -- Nov. 2025}
+      \resumeItemListStart
+        \resumeItem{Built and deployed a containerized \textbf{full-stack} document management platform using \textbf{Django REST Framework and React} serving \textbf{500+ users} and reducing document processing time from days to hours.}
+      \resumeItemListEnd
+
+    \resumeSubheading
+      {SENA (Shiksha Evam Naitik Abhiyaan) NGO}{\small\textbf{Bengaluru}}
+      {\textbf{Backend Engineering Intern \& Convenor NITK Chapter} {\upshape $|$ Django, Bootstrap, Docker}}{May 2025 -- Jul. 2025}
+      \resumeItemListStart
+        \resumeItem{Developed and integrated a secure donations pipeline using the Cashfree Python SDK and built form-driven publishing workflows, enabling reliable payment processing, transaction tracking, and self-service content publishing for non-technical contributors.}
+      \resumeItemListEnd
+    \vspace{-3pt}
+  \resumeSubHeadingListEnd
+
+
+%-----------RESEARCH-----------
+\section{Research}
+\vspace{-3pt}
+  \resumeSubHeadingListStart
+    \resumeProjectHeading
+      {\textbf{Knowledge Graph Retrieval for Edge Root-Cause Analysis Using Small Local Models and Cloud LLMs}}{}%
+    \vspace{-2pt}%
+    \resumeSubSubheading
+      {J. Prasad, S. Kamath S., A. Kumar M., P. Warrier}{NITK Surathkal $|$ Manuscript, unpublished}%
+      \vspace{2pt}%
+      \begin{itemize}[leftmargin=0.2in, itemsep=-2pt]
+        \resumeItemTight{Evaluated whether 1--4B parameter models can perform \textbf{root-cause analysis} on a five-node \textbf{Raspberry Pi 5 k3s cluster} using \textbf{312 labelled episodes} (11 fault types + control) injected via \textbf{Chaos Mesh} and monitored with ATLAS.}
+        \resumeItemTight{Designed a deterministic, in-process \textbf{knowledge graph retrieval} (KAG-inspired, no LLM-based extraction), lifting Llama-3.2-1B strict top-1 accuracy from \textbf{6.8\% to 54.5\%}; zero-shot Qwen3.5-4B reached \textbf{64.8\%} vs. \textbf{65.9\%} for a cloud LLM (no significant difference).}
+        \resumeItemTight{A \textbf{QLoRA-tuned 1B model} reached \textbf{79.5\%}, 14.8\,pp above the best zero-shot local model (Holm-corrected $p = 0.032$).}
+      \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+
+%-----------PROJECTS-----------
+\newpage
+\section{Projects}
+  \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{Memora --- Redis compatible In-Memory Database} $|$ \emph{Go, Python, TCP, Concurrent Systems}}{}
+      \item[] https://github.com/Jishnu-Prasad888/Memora \vspace{-8pt}
+      \resumeItemListStart
+        \resumeItem{Built a Redis-compatible in-memory key-value database in Go with \textbf{RESP protocol} support, concurrent TCP client handling, custom \textbf{hash-table storage}, \textbf{TTL expiration}, and \textbf{RDB-style snapshot persistence}.}
+        \resumeItem{Developed CLI and Python GUI clients for administration and monitoring, achieving \textbf{226K+ ops/sec} over \textbf{1M benchmarked operations} with \textbf{39\textmu s P50} and \textbf{2.0ms P99} latency under concurrent workloads.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{ATLAS --- Distributed Monitoring and Observability Platform} $|$ \emph{ReactJS, Django, NATS JetStream, AI, Redis, Cloudflare}}{}
+      \item[] https://github.com/Jishnu-Prasad888/ATLAS \vspace{-8pt}
+      \resumeItemListStart
+        \resumeItem{Built a distributed \textbf{Linux fleet management and observability platform} for managing servers without direct SSH access, using a centralized \textbf{ATLAS} control plane and lightweight \textbf{Beacon} agents.}
+        \resumeItem{Engineered secure \textbf{NATS JetStream} communication with durable delivery, offline buffering, message replay, dead-letter queues, and \textbf{mTLS}, enabling resilient remote fleet operations.}
+        \resumeItem{Developed real-time observability for \textbf{CPU, RAM, disk, network, processes, Docker, and Kubernetes}, with historical metrics, live telemetry streaming, diagnostics, and centralized log analysis.}
+        \resumeItem{Implemented multi-tenant \textbf{RBAC}, immutable audit logging, network diagnostics, and \textbf{Multi-Agent AI-assisted} log, telemetry, anomaly, and root-cause analysis; deployed with \textbf{Docker}, \textbf{Nginx}, \textbf{Cloudflare Tunnel}, and \textbf{Vercel}.}
+      \resumeItemListEnd
+    \vspace{-3pt}
+  \resumeSubHeadingListEnd
+
+
+%-----------TECHNICAL SKILLS-----------
+\section{Technical Skills}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Languages}{: Python, JavaScript/TypeScript, C++, Go, MATLAB} \\ \vspace{4pt}
+     \textbf{Frameworks \& Libraries}{: Django, FastAPI, React, Next.js, LangChain, PyTorch, TensorFlow/Keras, OpenCV} \\ \vspace{4pt}
+     \textbf{Tools \& Platforms}{: Linux, Docker, Kubernetes, PostgreSQL, Redis, Git, MCP, RAG, Knowledge Graphs, Ansible, AWS (basics)}
+    }}
+ \end{itemize}
+
+
+%-----------CERTIFICATIONS-----------
+\section{Certifications}
+\vspace{-2pt}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{Anthropic}{: Advanced Topics in Model Context Protocol} \quad $|$ \quad \textbf{The Linux Foundation}{: Introduction to Kubernetes (LFS158)} \\ \vspace{4pt}
+     \textbf{Google Cloud}{: Build Intelligent Agents with Agent Development Kit (ADK); Google Cloud Infrastructure Foundation} \\ \vspace{4pt}
+     \textbf{AWS}{: Cloud Computing Foundations}
+    }}
+ \end{itemize}
+
+
+%-----------LEADERSHIP-----------
+\section{Leadership \& Extracurriculars}
+  \resumeSubHeadingListStart
+    \item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{Top 10 / 1,922 Teams --- Caterpillar Autonomy Challenge, IIT Madras} & \textit{\small Team Member, NITK CATERBOTS} \\[2pt]
+      \multicolumn{2}{l}{\textbf{Amateur Astronomy Club (AAC) --- Chief Technical Coordinator}} \\[2pt]
+      \multicolumn{2}{l}{\textbf{Open Source Contributions to Homelab-Monitor \& Tabularis; GSSoC'25,'26}} \\[2pt]
+      \multicolumn{2}{l}{\textbf{Smart India Hackathon (NITK Internal Round) Top 1 in problem statement}} \\
+    \end{tabular*}
+  \resumeSubHeadingListEnd
+
+
+\end{document}
