@@ -82,6 +82,22 @@
 % ── EXPERIENCE ───────────────────────────────────────────────────────────────
 \section*{Experience}
 
+\entryHeader{Vidyera Tech (StudyNode) --- Backend \& AI Engineer}{Dec 2026 -- Present}
+\entryMeta{EdTech Platform · Next.js, TanStack Query, FastAPI, gRPC, RAG, Celery, RabbitMQ, Redis, PostgreSQL, Qdrant}
+\begin{itemize}
+  \resumeItem{Shipped student and admin features in \textbf{Next.js}: a unified settings page, per-feature kill switches with a coming-soon page, Google-only production sign-in, and typed central key registries for Redis, TanStack Query and browser storage.}
+  \resumeItem{Built the \textbf{RAG study-help pipeline} across the app and its AI layer (LlamaParse, Qdrant, \textbf{gRPC RagService}) with server-graded quiz checks, credit-aware uploads and a SHA-256 \textbf{global book catalog} that reuses already-embedded textbooks.}
+\end{itemize}
+
+\vspace{0.4em}
+\entryHeader{Whimsync --- Core Contributor}{Nov 2026 -- Present}
+\entryMeta{Open-Source AI Memory \& Context Layer · TypeScript, Bun, Python, pgvector, BullMQ, MinIO, Gemini, Docker}
+\begin{itemize}
+  \resumeItem{Redesigned the \textbf{multi-tenant schema} (workspace scoping enforced by composite foreign keys, versioned sources, partial \textbf{HNSW} indexes) and built a \textbf{hybrid-retrieval} memory-consolidation pipeline (pgvector + BM25, reciprocal-rank fusion).}
+  \resumeItem{Built a per-page PDF parse router (PyMuPDF / LlamaParse / VLM) and \textbf{whimsync-evals}, a Docker-isolated benchmark harness with an \textbf{LLM judge}, whose 84-document run led to removing a parse tier that failed on scans.}
+\end{itemize}
+
+\vspace{0.4em}
 \entryHeader{HALE (Healthcare Analytics and Language Engineering) -  In-Semester Intern}{Jan 2026 -- Present}
 \entryMeta{NITK Surathkal · Python, TensorFlow, PyTorch, Computer Vision, Vision Transformers, RAG, LangChain}
 \begin{itemize}
@@ -173,7 +189,7 @@
 \begin{tabularx}{\textwidth}{@{} l X @{}}
   \textbf{Languages}          & Python,JavaScript,TypeScript,C++ ,Go,Java, MATLAB, GraphQL, Bash,R \\[3pt]
   \textbf{Frameworks \& Libs} & React, React Native, Next.js, NodeJS, Django, FastAPI, TensorFlow, PyTorch, OpenCV, ROS2, LangChain, LangGraph \\[3pt]
-  \textbf{Tools \& Platforms} & Git, Tailwind CSS, Electron.js ,Docker, Kubernetes, Kafka, PostgreSQL, TimescaleDB, ChromaDB, Redis \\
+  \textbf{Tools \& Platforms} & Git, Tailwind CSS, Electron.js ,Docker, Kubernetes, Kafka, RabbitMQ, gRPC, PostgreSQL, pgvector, Qdrant, TimescaleDB, ChromaDB, Redis \\
 \end{tabularx}
 \normalsize
 

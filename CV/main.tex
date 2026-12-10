@@ -125,6 +125,26 @@
 %-----------EXPERIENCE-----------
 \section{Experience}
   \resumeSubHeadingListStart
+    \resumeSubheading
+  {Vidyera Tech --- StudyNode}{EdTech Platform}
+  {Backend \& AI Engineer $|$ \emph{FastAPI, gRPC, RAG, Celery, RabbitMQ, Redis, PostgreSQL, Qdrant}}{Dec 2026 -- Present}
+  \resumeItemListStart
+    \resumeItem{Built StudyNode's \textbf{RAG study-help pipeline} across the app and its AI layer: \textbf{LlamaParse} ingestion, \textbf{Qdrant} embeddings and a \textbf{gRPC RagService} behind book chat with server-graded quiz checks, credit-aware partial-book uploads, a SHA-256 \textbf{global book catalog} that reuses already-embedded textbooks, and deferred embedding deletion purged by Celery beat.}
+    \resumeItem{Hardened the platform for production: native \textbf{mTLS} with hot-reloaded certificates between app and AI layer, SSRF checks on job URLs, Redis-backed per-user upload and AI rate limits, \textbf{RabbitMQ} back-pressure, file-signature checks, hashed invite tokens and \textbf{PostgreSQL RLS}.}
+    \resumeItem{Built operations tooling: \textbf{Grafana Cloud} metrics, logs and alerts via Alloy, a Telegram ops bot with runtime kill switches and an audit log, cross-provider LLM fallback behind a circuit breaker, and an \textbf{OpenAPI-to-TypeScript} contract generator with a CI drift gate.}
+    \resumeItem{Shipped student and admin features in \textbf{Next.js}: a unified settings page, per-feature kill switches with a coming-soon page, Google-only production sign-in, and typed central key registries for Redis, TanStack Query and browser storage.}
+  \resumeItemListEnd
+
+\resumeSubheading
+  {Whimsync --- Open-Source AI Memory \& Context Layer}{github.com/whimsync}
+  {Core Contributor $|$ \emph{TypeScript, Bun, Python, pgvector, BullMQ, MinIO, Gemini, Docker}}{Nov 2026 -- Present}
+  \resumeItemListStart
+    \resumeItem{Redesigned the \textbf{multi-tenant schema} around org/workspace scoping, with composite foreign keys that make cross-workspace rows impossible, versioned sources (create/append/replace) and inline embeddings on partial \textbf{HNSW} indexes, across DB, API, worker and extractor.}
+    \resumeItem{Built a configurable memory-consolidation (``dreaming'') pipeline with LLM noise filtering, \textbf{hybrid retrieval} (pgvector + BM25, reciprocal-rank fusion, recency pinning, claim expiry) and structured Gemini consolidation, plus a per-page \textbf{PDF parse router} across PyMuPDF, LlamaParse and a VLM with figure cropping.}
+    \resumeItem{Created \textbf{whimsync-evals}, a Docker-isolated evaluation harness (CLI + web UI) that pins each run to an extractor commit and scores text, structure, links, routing and cost with deterministic checks and an \textbf{LLM judge}; its 84-document benchmark led to removing a parse tier that returned no text on scans.}
+    \resumeItem{Fixed extractor and worker correctness issues: VLM routing false positives that triggered paid calls, split PDF hyperlinks, an empty Gemini response schema from a Zod v4 incompatibility, and orphaned MinIO artifacts swept by a BullMQ scheduler.}
+  \resumeItemListEnd
+
   \resumeSubheading
   {SPIRE (Signal Processing, Interpretation and REpresentation) Lab}{IISC}
   {Research Intern $|$ \emph{RAG, Python, React, Agentic AI}}{May 2026 -- July 2026}
@@ -207,22 +227,6 @@
 \resumeItemListEnd
 
 
-
-
-
-      \resumeProjectHeading
-          {\textbf{RescueMind} $|$ \emph{FastAPI, Go, gRPC, RAG, Redis, WebSockets}}
-          {IET NITK Project Expo 2026}
-          {https://github.com/Jishnu-Prasad888/RescueMind}
-          \resumeItemListStart
-          \resumeItem{Built an AI-powered disaster intelligence platform for real-time satellite and aerial imagery analysis using CNN-generated grid heatmaps across 5 disaster categories.}
-
-\resumeItem{Engineered a distributed backend using FastAPI, Go, gRPC, Redis, and WebSockets to process live RSS feeds and AIS ship-tracking streams with end-to-end response latencies of \textbf{\raise.17ex\hbox{$\scriptstyle\sim$}50--200\,ms}.}
-
-\resumeItem{Designed low-latency event-driven system architecture supporting concurrent multimodal data ingestion, inference, and real-time dashboard updates.}
-            \resumeItem{Built an autonomous rover prototype using YOLO-based vision and sensor fusion with a hardware safety override.}
-          \resumeItemListEnd
-
       \resumeProjectHeading
           {\textbf{PacketLens} $|$ \emph{C++, Qt6, Python, Linux Networking, MCP (Model Context Protocol)}}
           {}
@@ -235,19 +239,6 @@
             \resumeItem{Exposed a lightweight HTTP API and MCP integration for natural-language querying of network activity.}
           \resumeItemListEnd
 
-      \resumeProjectHeading
-          {\textbf{Browser-RAG --- Local Browser History Retrieval-Augmented Generation} $|$ \emph{Python, FastAPI, React, TypeScript, ChromaDB, Ollama, LLaMA 3.2}}
-          {}
-          {https://github.com/Jishnu-Prasad888/Browser-RAG}
-          \resumeItemListStart
-            \resumeItem{Built a local-first RAG system that extracts and processes browser history from Chrome, Firefox, and Edge across Windows and Linux.}
-            \resumeItem{Designed a content pipeline to download, chunk, and embed visited web pages into ChromaDB for efficient semantic retrieval.}
-            \resumeItem{Implemented a FastAPI backend with Ollama-powered LLaMA 3.2 for context-aware question answering over personal browsing data.}
-            \resumeItem{Developed a React + TypeScript chat interface with conversation history, markdown rendering, and responsive UI.}
-            \resumeItem{Integrated smart filtering, deduplication, and domain blocking to optimize storage and retrieval quality.}
-          \resumeItemListEnd
-
-
     \resumeSubHeadingListEnd
 
 %-----------TECHNICAL SKILLS-----------
@@ -257,7 +248,7 @@
      \textbf{Languages}{: Python, C++, Go, JavaScript/TypeScript \quad \textit{Familiar:} Java, Bash, GraphQL, MATLAB, R} \\
      \textbf{Frameworks}{: FastAPI, Django, React, Next.js} \\
      \textbf{ML \& CV}{: Langchain, MCP(Model Context Protocol), ADK (Agent Developemnt Kit), PyTorch, TensorFlow, OpenCV} \\
-     \textbf{Tools}{: Linux, Docker, Kubernetes, PostgreSQL, Redis, Git}
+     \textbf{Tools}{: Linux, Docker, Kubernetes, PostgreSQL, pgvector, Qdrant, Redis, RabbitMQ, Celery, gRPC, BullMQ, MinIO, Grafana, Git}
     }}
  \end{itemize}
 

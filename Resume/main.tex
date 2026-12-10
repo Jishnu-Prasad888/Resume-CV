@@ -126,11 +126,31 @@
 \section{Experience}
   \resumeSubHeadingListStart
     \resumeSubheading
+  {Vidyera Tech --- StudyNode}{\textbf{EdTech Platform}}
+  {\textbf{Backend \& AI Engineer} $|$ \emph{FastAPI, gRPC, RAG, Celery, RabbitMQ, Redis, PostgreSQL, Qdrant}}{Dec 2026 -- Present}
+  \resumeItemListStart
+    \resumeItem{Built the \textbf{RAG study-help pipeline} across the app and its AI layer (LlamaParse, Qdrant, \textbf{gRPC RagService}) with server-graded quiz checks, credit-aware uploads and a SHA-256 \textbf{global book catalog} that reuses already-embedded textbooks.}
+    \resumeItem{Hardened production with native \textbf{mTLS}, SSRF checks, Redis-backed per-user rate limits, RabbitMQ back-pressure and \textbf{PostgreSQL RLS}; added \textbf{Grafana Cloud} alerting, a Telegram ops bot with kill switches, and cross-provider LLM fallback.}
+  \resumeItemListEnd
+
+\vspace{-1pt}
+
+\resumeSubheading
+  {Whimsync --- Open-Source AI Memory \& Context Layer}{\textbf{github.com/whimsync}}
+  {\textbf{Core Contributor} $|$ \emph{TypeScript, Bun, Python, pgvector, BullMQ, MinIO, Gemini, Docker}}{Nov 2026 -- Present}
+  \resumeItemListStart
+    \resumeItem{Redesigned the \textbf{multi-tenant schema} (workspace scoping enforced by composite foreign keys, versioned sources, partial \textbf{HNSW} indexes) and built a \textbf{hybrid-retrieval} memory-consolidation pipeline (pgvector + BM25, reciprocal-rank fusion).}
+    \resumeItem{Built a per-page PDF parse router (PyMuPDF / LlamaParse / VLM) and \textbf{whimsync-evals}, a Docker-isolated benchmark harness with an \textbf{LLM judge}, whose 84-document run led to removing a parse tier that failed on scans.}
+  \resumeItemListEnd
+
+\vspace{-1pt}
+
+    \resumeSubheading
   {SPIRE (Signal Processing, Interpretation and REpresentation) Lab}{\textbf{Indian Institute of Science ( IISC )}}
   {\textbf{Research Intern} $|$ \emph{Multimodal Retrieval Systems \& LLM Evaluation}}{May 2026 -- July 2026}
 \resumeItemListStart
-\resumeItem{Built a \textbf{multilingual (English \& Kannada) multimodal RAG system} for SBI banking forms and documentation, integrating \textbf{OCR and web scraping}, alongside a \textbf{multi-agent retrieval framework} that dynamically routed queries across PDF, Markdown, Excel, and HTML sources for accurate, context-aware question answering.}
-\resumeItem{Implemented a \textbf{Knowledge-Augmented Generation (KAG)} architecture to overcome limitations of traditional RAG on complex banking queries, enhancing context recall and faithfulness.}
+\resumeItem{Built a \textbf{multilingual (English \& Kannada) multimodal RAG system} for SBI banking documents with \textbf{OCR and web scraping} and a \textbf{multi-agent retrieval framework} routing queries across PDF, Markdown, Excel, and HTML sources.}
+\resumeItem{Implemented a \textbf{Knowledge-Augmented Generation (KAG)} architecture, improving context recall and faithfulness on complex queries.}
 \resumeItem{\textbf{Fine-tuned a Qwen3-27B-Instruct model} on a custom evaluation dataset to act as an answer-quality critic, scoring responses on \textbf{Accuracy, Answer Relevancy, and Faithfulness} to enable a \textbf{DeepThink feedback loop}}
 
 \resumeItemListEnd
@@ -141,10 +161,9 @@
   {HALE (Healthcare Analytics and Language Engineering) Lab}{\textbf{IT Dept. NITK}}
   {\textbf{Research Intern} $|$ \emph{Kubernetes, Redis, RAG, Ansible, Raspberry PI}}{Jan 2026 -- Present}
   \resumeItemListStart
-    \resumeItem{Engineered and operated a multi-node \textbf{Raspberry Pi k3s cluster} with \textbf{MetalLB and NGINX Ingress}, enabling load-balanced, TLS-secured service delivery.}
-    \resumeItem{Built a full observability stack using \textbf{Prometheus, Grafana, Loki, and Promtail} for centralized monitoring and log aggregation.}
-    \resumeItem{Deployed distributed AWS S3 compatible object storage with \textbf{MinIO}, Flask/React applications, and \textbf{JupyterHub}, addressing multi-node storage, image distribution, and service discovery challenges.}
-    \resumeItem{\textbf{Ansible}-based provisioning and orchestration for reproducible edge inference workloads on a Raspberry Pi 5 Kubernetes cluster.}
+    \resumeItem{Engineered and operated a multi-node \textbf{Raspberry Pi 5 k3s cluster} with \textbf{MetalLB and NGINX Ingress} for load-balanced, TLS-secured service delivery, provisioned reproducibly with \textbf{Ansible}.}
+    \resumeItem{Built an observability stack with \textbf{Prometheus, Grafana, Loki, and Promtail} for centralized monitoring and logs.}
+    \resumeItem{Deployed S3-compatible \textbf{MinIO} storage, Flask/React apps, and \textbf{JupyterHub}, solving multi-node storage and service discovery.}
   \resumeItemListEnd
 
 \vspace{-1pt}
@@ -153,18 +172,11 @@
       {Urban Records}{\textbf{Remote}}
       {\textbf{Freelance Full-Stack Engineer} $|$ \emph{Django, ReactJs, Docker, PostgreSQL, Dokploy}}{Sep.~2025 -- Nov.~2025}
 \resumeItemListStart
-\resumeItem{Built and deployed a containerized \textbf{full-stack} document management platform using \textbf{Django REST Framework and React} serving \textbf{500+ users} and reducing document processing time from days to hours.}
+\resumeItem{Built a containerized \textbf{Django REST + React} document platform serving \textbf{500+ users}, cutting processing from days to hours.}
 
 \resumeItemListEnd
 
 \vspace{-1pt}
-
-    \resumeSubheading
-      {SENA (Shiksha Evam Naitik Abhiyaan) NGO}{\textbf{Bengaluru}}
-      {\textbf{Backend Engineering Intern \& Convenor NITK Chapter} $|$ \emph{Django, Bootstrap, Docker}}{May~2025 -- Jul.~2025}
-      \resumeItemListStart
-\resumeItem{Developed and integrated a secure donations pipeline using the Cashfree Python SDK and built form-driven publishing workflows, enabling reliable payment processing, transaction tracking, and self-service content publishing for non-technical contributors.}
-      \resumeItemListEnd
 
   \resumeSubHeadingListEnd
 
@@ -199,9 +211,7 @@
 
 \resumeItem{Engineered secure \textbf{NATS JetStream} communication with durable delivery, offline buffering, message replay, dead-letter queues, and \textbf{mTLS}, enabling resilient remote fleet operations.}
 
-\resumeItem{Developed real-time observability for \textbf{CPU, RAM, disk, network, processes, Docker, and Kubernetes}, with historical metrics, live telemetry streaming, diagnostics, and centralized log analysis.}
-
-\resumeItem{Implemented multi-tenant \textbf{RBAC}, immutable audit logging, process/container management, network diagnostics, and \textbf{Multi-Agent AI-assisted} log, telemetry, anomaly, and root-cause analysis; deployed with \textbf{Docker}, \textbf{Nginx}, \textbf{Cloudflare Tunnel}, and \textbf{Vercel}.}
+\resumeItem{Developed real-time observability for \textbf{CPU, RAM, disk, network, processes, Docker, and Kubernetes} with multi-tenant \textbf{RBAC}, audit logging and \textbf{multi-agent AI} root-cause analysis, deployed via Docker, Nginx and Cloudflare Tunnel.}
 
 \resumeItemListEnd
 
@@ -215,7 +225,7 @@
      \vspace{-1pt}
      \textbf{Frameworks \& Libraries}{: Django, FastAPI, React, Next.js, LangChain, PyTorch, OpenCV} \\[2pt]
      \vspace{-1pt}
-     \textbf{Tools \& Platforms}{: Linux, Docker, Kubernetes, PostgreSQL, Redis, Git, MCP}, RAG , AWS (basics)
+     \textbf{Tools \& Platforms}{: Linux, Docker, Kubernetes, PostgreSQL, pgvector, Redis, RabbitMQ, gRPC, Git, MCP, RAG, AWS (basics)}
     }}
  \end{itemize}
 

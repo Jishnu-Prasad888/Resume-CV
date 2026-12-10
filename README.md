@@ -14,6 +14,24 @@ B.Tech in Electrical and Electronics Engineering, CGPA: **7.18/10**
 
 ## Experience
 
+**Vidyera Tech — StudyNode** — *EdTech Platform*
+Backend & AI Engineer | *FastAPI, gRPC, RAG, Celery, RabbitMQ, Redis, PostgreSQL, Qdrant, Next.js*
+*Dec. 2026 – Present*
+
+- Built StudyNode's **RAG study-help pipeline** across the app and its AI layer: **LlamaParse** ingestion, **Qdrant** embeddings and a **gRPC RagService** behind book chat with server-graded quiz checks, credit-aware partial-book uploads, a SHA-256 **global book catalog** that reuses already-embedded textbooks, and deferred embedding deletion purged by Celery beat.
+- Hardened the platform for production: native **mTLS** with hot-reloaded certificates between app and AI layer, SSRF checks on job URLs, Redis-backed per-user upload and AI rate limits, **RabbitMQ** back-pressure, file-signature checks, hashed invite tokens and **PostgreSQL RLS**.
+- Built operations tooling: **Grafana Cloud** metrics, logs and alerts via Alloy, a Telegram ops bot with runtime kill switches and an audit log, cross-provider LLM fallback behind a circuit breaker, and an **OpenAPI-to-TypeScript** contract generator with a CI drift gate.
+- Shipped student and admin features in **Next.js**: a unified settings page, per-feature kill switches with a coming-soon page, Google-only production sign-in, and typed central key registries for Redis, TanStack Query and browser storage.
+
+**Whimsync — Open-Source AI Memory & Context Layer** — *[github.com/whimsync](https://github.com/whimsync)*
+Core Contributor | *TypeScript, Bun, Python, pgvector, BullMQ, MinIO, Gemini, Docker*
+*Nov. 2026 – Present*
+
+- Redesigned the **multi-tenant schema** around org/workspace scoping, with composite foreign keys that make cross-workspace rows impossible, versioned sources (create/append/replace) and inline embeddings on partial **HNSW** indexes, across DB, API, worker and extractor.
+- Built a configurable memory-consolidation ("dreaming") pipeline with LLM noise filtering, **hybrid retrieval** (pgvector + BM25, reciprocal-rank fusion, recency pinning, claim expiry) and structured Gemini consolidation, plus a per-page **PDF parse router** across PyMuPDF, LlamaParse and a VLM with figure cropping.
+- Created **whimsync-evals**, a Docker-isolated evaluation harness (CLI + web UI) that pins each run to an extractor commit and scores text, structure, links, routing and cost with deterministic checks and an **LLM judge**; its 84-document benchmark led to removing a parse tier that returned no text on scans.
+- Fixed extractor and worker correctness issues: VLM routing false positives that triggered paid calls, split PDF hyperlinks, an empty Gemini response schema from a Zod v4 incompatibility, and orphaned MinIO artifacts swept by a BullMQ scheduler.
+
 **SPIRE (Signal Processing, Interpretation and REpresentation) Lab** — *IISC*
 Research Intern | *RAG, Python, React, Agentic AI*
 *May 2026 – July 2026*
