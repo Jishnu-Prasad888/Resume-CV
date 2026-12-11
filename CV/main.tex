@@ -127,11 +127,13 @@
   \resumeSubHeadingListStart
     \resumeSubheading
   {Vidyera Tech --- StudyNode}{EdTech Platform}
-  {Backend \& AI Engineer $|$ \emph{FastAPI, gRPC, RAG, Celery, RabbitMQ, Redis, PostgreSQL, Qdrant}}{Dec 2026 -- Present}
+  {Backend \& AI Engineer $|$ \emph{Microservices, FastAPI, gRPC, Celery, RabbitMQ, Redis, Qdrant}}{Dec 2026 -- Present}
   \resumeItemListStart
+    \resumeItem{Worked across StudyNode's \textbf{microservice architecture}: a Next.js frontend, a FastAPI core API (feature slices with ports-and-adapters boundaries) and a separate Python \textbf{AI-layer service} reached over \textbf{gRPC} with versioned Protobuf contracts and CI drift tests, plus \textbf{Celery} ingestion, assessment and deletion workers on \textbf{RabbitMQ}, Celery beat, a Telegram ops-bot process and Redis, Qdrant, PostgreSQL and Cloudflare R2, deployed as Docker containers.}
     \resumeItem{Built StudyNode's \textbf{RAG study-help pipeline} across the app and its AI layer: \textbf{LlamaParse} ingestion, \textbf{Qdrant} embeddings and a \textbf{gRPC RagService} behind book chat with server-graded quiz checks, credit-aware partial-book uploads, a SHA-256 \textbf{global book catalog} that reuses already-embedded textbooks, and deferred embedding deletion purged by Celery beat.}
-    \resumeItem{Hardened the platform for production: native \textbf{mTLS} with hot-reloaded certificates between app and AI layer, SSRF checks on job URLs, Redis-backed per-user upload and AI rate limits, \textbf{RabbitMQ} back-pressure, file-signature checks, hashed invite tokens and \textbf{PostgreSQL RLS}.}
-    \resumeItem{Built operations tooling: \textbf{Grafana Cloud} metrics, logs and alerts via Alloy, a Telegram ops bot with runtime kill switches and an audit log, cross-provider LLM fallback behind a circuit breaker, and an \textbf{OpenAPI-to-TypeScript} contract generator with a CI drift gate.}
+    \resumeItem{Secured and hardened service-to-service traffic: native \textbf{mTLS} with hot-reloaded certificates and SAN pinning behind one shared channel builder for every gRPC client, \textbf{RabbitMQ} publisher confirms with back-pressure and a dead-letter queue, per-project in-flight caps and bounded concurrent RPCs, transport-TLS checks for Redis, AMQP and Postgres, and a non-root production image with the gRPC server and workers in Docker Compose.}
+    \resumeItem{Closed application-level gaps: Redis-backed per-user upload and AI rate limits that fall back to memory when Redis fails, SSRF checks on job URLs, file-signature checks, hashed invite tokens, closed production defaults and \textbf{PostgreSQL RLS}; pinned CI actions and added secret scanning.}
+    \resumeItem{Built operations tooling: \textbf{Grafana Cloud} metrics, logs and alerts via Alloy, a Telegram ops bot with runtime kill switches and an audit log that also receives alerts from the AI-layer API and every Celery worker, cross-provider LLM fallback behind a circuit breaker, and an \textbf{OpenAPI-to-TypeScript} contract generator with a CI drift gate.}
     \resumeItem{Shipped student and admin features in \textbf{Next.js}: a unified settings page, per-feature kill switches with a coming-soon page, Google-only production sign-in, and typed central key registries for Redis, TanStack Query and browser storage.}
   \resumeItemListEnd
 

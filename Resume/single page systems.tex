@@ -122,10 +122,10 @@
   \resumeSubHeadingListStart
     \resumeSubheading
   {Vidyera Tech --- StudyNode}{\textbf{EdTech Platform}}
-  {\textbf{Backend \& AI Engineer} $|$ \emph{FastAPI, gRPC, RAG, Celery, RabbitMQ, Redis, PostgreSQL, Qdrant}}{Dec 2026 -- Present}
+  {\textbf{Backend \& AI Engineer} $|$ \emph{Microservices, FastAPI, gRPC, Celery, RabbitMQ, Redis, Qdrant, Docker}}{Dec 2026 -- Present}
   \resumeItemListStart
-    \resumeItem{Built the \textbf{RAG study-help pipeline} across the app and its AI layer (LlamaParse, Qdrant, \textbf{gRPC RagService}) with server-graded quiz checks, credit-aware uploads and a SHA-256 \textbf{global book catalog} that reuses already-embedded textbooks.}
-    \resumeItem{Hardened production with native \textbf{mTLS}, SSRF checks, Redis-backed per-user rate limits, RabbitMQ back-pressure and \textbf{PostgreSQL RLS}; added \textbf{Grafana Cloud} alerting, a Telegram ops bot with kill switches, and cross-provider LLM fallback.}
+    \resumeItem{Built the \textbf{RAG study-help pipeline} on a \textbf{microservice} stack: FastAPI core API, a Python \textbf{AI-layer service} over \textbf{gRPC} and \textbf{Celery} workers on \textbf{RabbitMQ}, with LlamaParse, Qdrant and a SHA-256 book catalog.}
+    \resumeItem{Secured inter-service gRPC with native \textbf{mTLS}; hardened ingestion with RabbitMQ publisher confirms, back-pressure and a dead-letter queue; added Redis rate limits, \textbf{PostgreSQL RLS} and \textbf{Grafana Cloud} alerting.}
   \resumeItemListEnd
 
 \resumeSubheading

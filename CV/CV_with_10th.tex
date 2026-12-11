@@ -81,10 +81,11 @@
 \section*{Experience}
 
 \entryHeader{Vidyera Tech (StudyNode) --- Backend \& AI Engineer}{Dec 2026 -- Present}
-\entryMeta{EdTech Platform · FastAPI, gRPC, RAG, Celery, RabbitMQ, Redis, PostgreSQL, Qdrant}
+\entryMeta{EdTech Platform · Microservices, FastAPI, gRPC, Celery, RabbitMQ, Redis, PostgreSQL, Qdrant, Docker}
 \begin{itemize}
-  \resumeItem{Built the \textbf{RAG study-help pipeline} across the app and its AI layer (LlamaParse, Qdrant, \textbf{gRPC RagService}) with server-graded quiz checks, credit-aware uploads and a SHA-256 \textbf{global book catalog} that reuses already-embedded textbooks.}
-  \resumeItem{Hardened production with native \textbf{mTLS}, SSRF checks, Redis-backed per-user rate limits, RabbitMQ back-pressure and \textbf{PostgreSQL RLS}; added \textbf{Grafana Cloud} alerting, a Telegram ops bot with kill switches, and cross-provider LLM fallback.}
+  \resumeItem{Built across a \textbf{microservice architecture}: a Next.js frontend, a FastAPI core API and a separate Python \textbf{AI-layer service} called over \textbf{gRPC} (versioned Protobuf contracts with CI drift tests), with \textbf{Celery} ingestion, assessment and deletion workers on \textbf{RabbitMQ}, shipped as Docker containers.}
+  \resumeItem{Built the \textbf{RAG study-help pipeline} across both services (LlamaParse, Qdrant, \textbf{gRPC RagService}) with server-graded quiz checks, credit-aware uploads and a SHA-256 \textbf{global book catalog} that reuses already-embedded textbooks.}
+  \resumeItem{Secured service-to-service traffic with native \textbf{mTLS} (hot-reloaded certificates) and made ingestion resilient with RabbitMQ publisher confirms, back-pressure, a dead-letter queue and per-project in-flight caps; added Redis-backed rate limits, \textbf{PostgreSQL RLS}, \textbf{Grafana Cloud} alerting and a Telegram ops bot with kill switches.}
 \end{itemize}
 
 \vspace{0.4em}
